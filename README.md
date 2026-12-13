@@ -18,7 +18,7 @@ https://youtu.be/e9JZJ8ei0Nk
 
 •	建立 3D 專案並設定攝影機視角
 
-•	建立 3D 角色並設定左右移動控制，加上 Collider 與 Rigidbody
+•	建立 3D 角色並設定左右移動控制（AD/左右按鍵），加上 Collider 與 Rigidbody
 
 •	製作金幣（1000元）、銀幣（100元）、銅幣（10元）三種 3D 模型與 Prefab，並確認外層根物件的旋轉角度（例如轉 90 度）存回 Prefab
 
